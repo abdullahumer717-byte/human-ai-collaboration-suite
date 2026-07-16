@@ -1,0 +1,6 @@
+{
+  "name": "Diligence Statement Workshop",
+  "description": "An interactive workbook and AI-assisted compiler to reflect on AI collaborations and draft ethical, transparent diligence statements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
